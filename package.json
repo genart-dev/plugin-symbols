@@ -57,8 +57,6 @@
     "@genart-dev/symbols": "^0.1.0"
   },
   "devDependencies": {
-    "canvas": "^3.2.1",
-    "path2d": "^0.3.1",
     "tsup": "^8.3.6",
     "typescript": "^5.7.3",
     "vitest": "^3.0.5"

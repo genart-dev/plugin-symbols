@@ -1,0 +1,2208 @@
+{
+  "genart": "1.2",
+  "id": "symbol-layer",
+  "title": "Symbol Layer",
+  "created": "2026-03-06T00:00:00Z",
+  "modified": "2026-03-06T00:00:00Z",
+  "renderer": {
+    "type": "canvas2d"
+  },
+  "canvas": {
+    "width": 1496,
+    "height": 976
+  },
+  "parameters": [],
+  "colors": [],
+  "state": {
+    "seed": 1,
+    "params": {},
+    "colorPalette": []
+  },
+  "algorithm": "function sketch(ctx){var W=1496,H=976,CW=240,CH=200,PAD=8,LABEL_H=34,COLS=6,ROWS=4;ctx.fillStyle=\"#0d0d1a\";ctx.fillRect(0,0,W,H);for(var r=0;r<ROWS;r++){for(var c=0;c<COLS;c++){var x=PAD+c*(CW+PAD),y=PAD+r*(CH+LABEL_H+PAD)+LABEL_H;ctx.fillStyle=\"#1a1a2e\";ctx.fillRect(x,y,CW,CH);ctx.strokeStyle=\"#333344\";ctx.lineWidth=0.5;ctx.strokeRect(x+0.5,y+0.5,CW-1,CH-1);}}return{};}",
+  "layers": [
+    {
+      "id": "title-0",
+      "type": "typography:text",
+      "name": "Title: cat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "cat",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-0",
+      "type": "typography:text",
+      "name": "Subtitle: ph:cat (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:cat (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-0",
+      "type": "symbols:symbol",
+      "name": "cat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 24,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-cat",
+        "iconifyId": "ph:cat",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M96 140a12 12 0 1 1-12-12a12 12 0 0 1 12 12m76-12a12 12 0 1 0 12 12a12 12 0 0 0-12-12m60-80v88c0 52.93-46.65 96-104 96S24 188.93 24 136V48a16 16 0 0 1 27.31-11.31c.14.14.26.27.38.41L69 57a111.22 111.22 0 0 1 118.1 0l17.21-19.9c.12-.14.24-.27.38-.41A16 16 0 0 1 232 48m-16 0l-21.56 24.8a8 8 0 0 1-10.81 1.2A89 89 0 0 0 168 64.75V88a8 8 0 1 1-16 0V59.05a97.4 97.4 0 0 0-16-2.72V88a8 8 0 1 1-16 0V56.33a97.4 97.4 0 0 0-16 2.72V88a8 8 0 1 1-16 0V64.75A89 89 0 0 0 72.37 74a8 8 0 0 1-10.81-1.17L40 48v88c0 41.66 35.21 76 80 79.67v-20.36l-13.66-13.66a8 8 0 0 1 11.32-11.31L128 180.68l10.34-10.34a8 8 0 0 1 11.32 11.31L136 195.31v20.36c44.79-3.69 80-38 80-79.67Z\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-1",
+      "type": "typography:text",
+      "name": "Title: tree",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tree",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-1",
+      "type": "typography:text",
+      "name": "Subtitle: ph:tree (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:tree (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-1",
+      "type": "symbols:symbol",
+      "name": "tree",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 272,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-tree",
+        "iconifyId": "ph:tree",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M198.1 62.59a76 76 0 0 0-140.2 0A71.71 71.71 0 0 0 16 127.8C15.9 166 48 199 86.14 200a72.1 72.1 0 0 0 33.86-7.53V232a8 8 0 0 0 16 0v-39.53a72.2 72.2 0 0 0 32 7.53h1.82c38.18-1 70.29-34 70.18-72.2a71.71 71.71 0 0 0-41.9-65.21M169.45 184A56.08 56.08 0 0 1 136 174v-41l43.58-21.78a8 8 0 1 0-7.16-14.32L136 115.06V88a8 8 0 0 0-16 0v51.06l-36.42-18.22a8 8 0 1 0-7.16 14.32L120 156.94v17a56 56 0 0 1-33.45 10c-29.65-.71-54.63-26.42-54.55-56.1A55.77 55.77 0 0 1 67.11 76a8 8 0 0 0 4.53-4.67a60 60 0 0 1 112.72 0a8 8 0 0 0 4.53 4.67A55.79 55.79 0 0 1 224 127.84c.08 29.68-24.9 55.39-54.55 56.16\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-2",
+      "type": "typography:text",
+      "name": "Title: sun",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "sun",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-2",
+      "type": "typography:text",
+      "name": "Subtitle: ph:sun (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:sun (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-2",
+      "type": "symbols:symbol",
+      "name": "sun",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 520,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-sun",
+        "iconifyId": "ph:sun",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0m72 88a64 64 0 1 1-64-64a64.07 64.07 0 0 1 64 64m-16 0a48 48 0 1 0-48 48a48.05 48.05 0 0 0 48-48M58.34 69.66a8 8 0 0 0 11.32-11.32l-16-16a8 8 0 0 0-11.32 11.32Zm0 116.68l-16 16a8 8 0 0 0 11.32 11.32l16-16a8 8 0 0 0-11.32-11.32M192 72a8 8 0 0 0 5.66-2.34l16-16a8 8 0 0 0-11.32-11.32l-16 16A8 8 0 0 0 192 72m5.66 114.34a8 8 0 0 0-11.32 11.32l16 16a8 8 0 0 0 11.32-11.32ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8m80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8m112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-3",
+      "type": "typography:text",
+      "name": "Title: heart",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "heart",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-3",
+      "type": "typography:text",
+      "name": "Subtitle: ph:heart (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:heart (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-3",
+      "type": "symbols:symbol",
+      "name": "heart",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 768,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-heart",
+        "iconifyId": "ph:heart",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M178 40c-20.65 0-38.73 8.88-50 23.89C116.73 48.88 98.65 40 78 40a62.07 62.07 0 0 0-62 62c0 70 103.79 126.66 108.21 129a8 8 0 0 0 7.58 0C136.21 228.66 240 172 240 102a62.07 62.07 0 0 0-62-62m-50 174.8c-18.26-10.64-96-59.11-96-112.8a46.06 46.06 0 0 1 46-46c19.45 0 35.78 10.36 42.6 27a8 8 0 0 0 14.8 0c6.82-16.67 23.15-27 42.6-27a46.06 46.06 0 0 1 46 46c0 53.61-77.76 102.15-96 112.8\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-4",
+      "type": "typography:text",
+      "name": "Title: star",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "star",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-4",
+      "type": "typography:text",
+      "name": "Subtitle: ph:star (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:star (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-4",
+      "type": "symbols:symbol",
+      "name": "star",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1016,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-star",
+        "iconifyId": "ph:star",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M239.18 97.26A16.38 16.38 0 0 0 224.92 86l-59-4.76l-22.78-55.09a16.36 16.36 0 0 0-30.27 0L90.11 81.23L31.08 86a16.46 16.46 0 0 0-9.37 28.86l45 38.83L53 211.75a16.38 16.38 0 0 0 24.5 17.82l50.5-31.08l50.53 31.08A16.4 16.4 0 0 0 203 211.75l-13.76-58.07l45-38.83a16.43 16.43 0 0 0 4.94-17.59m-15.34 5.47l-48.7 42a8 8 0 0 0-2.56 7.91l14.88 62.8a.37.37 0 0 1-.17.48c-.18.14-.23.11-.38 0l-54.72-33.65a8 8 0 0 0-8.38 0l-54.72 33.67c-.15.09-.19.12-.38 0a.37.37 0 0 1-.17-.48l14.88-62.8a8 8 0 0 0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16a8 8 0 0 0 6.72-4.94l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153 91.86a8 8 0 0 0 6.75 4.92l63.92 5.16c.15 0 .24 0 .33.29s0 .4-.16.5\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-5",
+      "type": "typography:text",
+      "name": "Title: mountains",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 10,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "mountains",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-5",
+      "type": "typography:text",
+      "name": "Subtitle: ph:mountains (fill)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 24,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "ph:mountains (fill)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "ph-5",
+      "type": "symbols:symbol",
+      "name": "mountains",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1264,
+        "y": 58,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-mountains",
+        "iconifyId": "ph:mountains",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M164 80a28 28 0 1 0-28-28a28 28 0 0 0 28 28m0-40a12 12 0 1 1-12 12a12 12 0 0 1 12-12m90.88 155.92l-54.56-92.08A15.87 15.87 0 0 0 186.55 96a15.85 15.85 0 0 0-13.76 7.84L146.63 148l-44.84-76.1a16 16 0 0 0-27.58 0L1.11 195.94A8 8 0 0 0 8 208h240a8 8 0 0 0 6.88-12.08M88 80l23.57 40H64.43ZM22 192l33-56h66l18.74 31.8L154 192Zm150.57 0l-16.66-28.28L186.55 112L234 192Z\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e0e0e0",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-6",
+      "type": "typography:text",
+      "name": "Title: anchor",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "anchor",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-6",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:anchor (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:anchor (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-0",
+      "type": "symbols:symbol",
+      "name": "anchor",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 24,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-anchor",
+        "iconifyId": "lucide:anchor",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M12 6v16m7-9l2-1a9 9 0 0 1-18 0l2 1m4-2h6\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-7",
+      "type": "typography:text",
+      "name": "Title: house",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "house",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-7",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:house (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:house (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-1",
+      "type": "symbols:symbol",
+      "name": "house",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 272,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-house",
+        "iconifyId": "lucide:house",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2},{\"d\":\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-8",
+      "type": "typography:text",
+      "name": "Title: flower",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "flower",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-8",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:flower (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:flower (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-2",
+      "type": "symbols:symbol",
+      "name": "flower",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 520,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-flower",
+        "iconifyId": "lucide:flower",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M12 16.5A4.5 4.5 0 1 1 7.5 12A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5a4.5 4.5 0 1 1-4.5 4.5m0-9V9m-4.5 3H9m7.5 0H15m-3 4.5V15M8 8l1.88 1.88m4.24 0L16 8m-8 8l1.88-1.88m4.24 0L16 16\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-9",
+      "type": "typography:text",
+      "name": "Title: cloud",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "cloud",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-9",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:cloud (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:cloud (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-3",
+      "type": "symbols:symbol",
+      "name": "cloud",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 768,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-cloud",
+        "iconifyId": "lucide:cloud",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-10",
+      "type": "typography:text",
+      "name": "Title: waves",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "waves",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-10",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:waves (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:waves (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-4",
+      "type": "symbols:symbol",
+      "name": "waves",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1016,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-waves",
+        "iconifyId": "lucide:waves",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-11",
+      "type": "typography:text",
+      "name": "Title: arrow-left",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 252,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "arrow-left",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-11",
+      "type": "typography:text",
+      "name": "Subtitle: lucide:arrow-left (stroke)",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 266,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "lucide:arrow-left (stroke)",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "lu-5",
+      "type": "symbols:symbol",
+      "name": "arrow-left",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1264,
+        "y": 300,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-arrow-left",
+        "iconifyId": "lucide:arrow-left",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"m12 19l-7-7l7-7m7 7H5\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-12",
+      "type": "typography:text",
+      "name": "Title: butterfly",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "butterfly",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-12",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:butterfly",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:butterfly",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-0",
+      "type": "symbols:symbol",
+      "name": "butterfly",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 24,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-butterfly",
+        "iconifyId": "tabler:butterfly",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M12 18.176a3 3 0 1 1-4.953-2.449l-.025.023A4.502 4.502 0 0 1 8.505 7c1.414 0 2.675.652 3.5 1.671a4.5 4.5 0 1 1 4.983 7.079A3 3 0 1 1 12.005 18zM12 19V9M9 3l3 2l3-2\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-13",
+      "type": "typography:text",
+      "name": "Title: planet",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "planet",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-13",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:planet",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:planet",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-1",
+      "type": "symbols:symbol",
+      "name": "planet",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 272,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-planet",
+        "iconifyId": "tabler:planet",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M18.816 13.58c2.292 2.138 3.546 4 3.092 4.9c-.745 1.46-5.783-.259-11.255-3.838c-5.47-3.579-9.304-7.664-8.56-9.123c.464-.91 2.926-.444 5.803.805\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2},{\"d\":\"M5 12a7 7 0 1 0 14 0a7 7 0 1 0-14 0\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-14",
+      "type": "typography:text",
+      "name": "Title: campfire",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "campfire",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-14",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:campfire",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:campfire",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-2",
+      "type": "symbols:symbol",
+      "name": "campfire",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 520,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-campfire",
+        "iconifyId": "tabler:campfire",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"m4 21l16-4m0 4L4 17m8-2a4 4 0 0 0 4-4c0-3-2-3-2-8c-4 2-6 5-6 8a4 4 0 0 0 4 4\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-15",
+      "type": "typography:text",
+      "name": "Title: sailboat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "sailboat",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-15",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:sailboat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:sailboat",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-3",
+      "type": "symbols:symbol",
+      "name": "sailboat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 768,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-sailboat",
+        "iconifyId": "tabler:sailboat",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M2 20a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1M4 18l-1-3h18l-1 3m-9-6h7l-7-9zM8 7l-2 5\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-16",
+      "type": "typography:text",
+      "name": "Title: kayak",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "kayak",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-16",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:kayak",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:kayak",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-4",
+      "type": "symbols:symbol",
+      "name": "kayak",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1016,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-kayak",
+        "iconifyId": "tabler:kayak",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M6.414 6.414a2 2 0 0 0 0-2.828L5 2.172L2.172 5l1.414 1.414a2 2 0 0 0 2.828 0m11.172 11.172a2 2 0 0 0 0 2.828L19 21.828L21.828 19l-1.414-1.414a2 2 0 0 0-2.828 0M6.5 6.5l11 11m4.5-15C12.017 5.101 4.373 10.452 2 22c9.983-2.601 17.627-7.952 20-19.5m-15.5 10l5 5m1-11l5 5\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-17",
+      "type": "typography:text",
+      "name": "Title: wave-square",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 494,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "wave-square",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-17",
+      "type": "typography:text",
+      "name": "Subtitle: tabler:wave-square",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 508,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "tabler:wave-square",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "tb-5",
+      "type": "symbols:symbol",
+      "name": "wave-square",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1264,
+        "y": 542,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-wave-square",
+        "iconifyId": "tabler:wave-square",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M3 12h5v8h4V4h4v8h5\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#e0e0e0",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-18",
+      "type": "typography:text",
+      "name": "Title: Fill Override",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "Fill Override",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-18",
+      "type": "typography:text",
+      "name": "Subtitle: fillOverride: #e74c3c",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 14,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "fillOverride: #e74c3c",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-0",
+      "type": "symbols:symbol",
+      "name": "cat",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 24,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-cat",
+        "iconifyId": "ph:cat",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M96 140a12 12 0 1 1-12-12a12 12 0 0 1 12 12m76-12a12 12 0 1 0 12 12a12 12 0 0 0-12-12m60-80v88c0 52.93-46.65 96-104 96S24 188.93 24 136V48a16 16 0 0 1 27.31-11.31c.14.14.26.27.38.41L69 57a111.22 111.22 0 0 1 118.1 0l17.21-19.9c.12-.14.24-.27.38-.41A16 16 0 0 1 232 48m-16 0l-21.56 24.8a8 8 0 0 1-10.81 1.2A89 89 0 0 0 168 64.75V88a8 8 0 1 1-16 0V59.05a97.4 97.4 0 0 0-16-2.72V88a8 8 0 1 1-16 0V56.33a97.4 97.4 0 0 0-16 2.72V88a8 8 0 1 1-16 0V64.75A89 89 0 0 0 72.37 74a8 8 0 0 1-10.81-1.17L40 48v88c0 41.66 35.21 76 80 79.67v-20.36l-13.66-13.66a8 8 0 0 1 11.32-11.31L128 180.68l10.34-10.34a8 8 0 0 1 11.32 11.31L136 195.31v20.36c44.79-3.69 80-38 80-79.67Z\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#e74c3c",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-19",
+      "type": "typography:text",
+      "name": "Title: Stroke Override",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "Stroke Override",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-19",
+      "type": "typography:text",
+      "name": "Subtitle: strokeOverride: #27ae60",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 262,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "strokeOverride: #27ae60",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-1",
+      "type": "symbols:symbol",
+      "name": "anchor",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 272,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-anchor",
+        "iconifyId": "lucide:anchor",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M12 6v16m7-9l2-1a9 9 0 0 1-18 0l2 1m4-2h6\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#27ae60",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-20",
+      "type": "typography:text",
+      "name": "Title: No Aspect Preserve",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "No Aspect Preserve",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-20",
+      "type": "typography:text",
+      "name": "Subtitle: star stretched to fill",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 510,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "star stretched to fill",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-2",
+      "type": "symbols:symbol",
+      "name": "star",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 520,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-star",
+        "iconifyId": "ph:star",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M239.18 97.26A16.38 16.38 0 0 0 224.92 86l-59-4.76l-22.78-55.09a16.36 16.36 0 0 0-30.27 0L90.11 81.23L31.08 86a16.46 16.46 0 0 0-9.37 28.86l45 38.83L53 211.75a16.38 16.38 0 0 0 24.5 17.82l50.5-31.08l50.53 31.08A16.4 16.4 0 0 0 203 211.75l-13.76-58.07l45-38.83a16.43 16.43 0 0 0 4.94-17.59m-15.34 5.47l-48.7 42a8 8 0 0 0-2.56 7.91l14.88 62.8a.37.37 0 0 1-.17.48c-.18.14-.23.11-.38 0l-54.72-33.65a8 8 0 0 0-8.38 0l-54.72 33.67c-.15.09-.19.12-.38 0a.37.37 0 0 1-.17-.48l14.88-62.8a8 8 0 0 0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16a8 8 0 0 0 6.72-4.94l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153 91.86a8 8 0 0 0 6.75 4.92l63.92 5.16c.15 0 .24 0 .33.29s0 .4-.16.5\",\"fill\":\"#000000\"}]",
+        "fillOverride": "",
+        "strokeOverride": "",
+        "preserveAspect": false
+      }
+    },
+    {
+      "id": "title-21",
+      "type": "typography:text",
+      "name": "Title: Blue Fill Override",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "Blue Fill Override",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-21",
+      "type": "typography:text",
+      "name": "Subtitle: fillOverride: #2980b9",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 758,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "fillOverride: #2980b9",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-3",
+      "type": "symbols:symbol",
+      "name": "house",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 768,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "lucide-house",
+        "iconifyId": "lucide:house",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2},{\"d\":\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "#2980b9",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-22",
+      "type": "typography:text",
+      "name": "Title: Gold Stroke",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "Gold Stroke",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-22",
+      "type": "typography:text",
+      "name": "Subtitle: strokeOverride: #f1c40f",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1006,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "strokeOverride: #f1c40f",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-4",
+      "type": "symbols:symbol",
+      "name": "butterfly",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1016,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "tabler-butterfly",
+        "iconifyId": "tabler:butterfly",
+        "viewBox": "0 0 24 24",
+        "paths": "[{\"d\":\"M12 18.176a3 3 0 1 1-4.953-2.449l-.025.023A4.502 4.502 0 0 1 8.505 7c1.414 0 2.675.652 3.5 1.671a4.5 4.5 0 1 1 4.983 7.079A3 3 0 1 1 12.005 18zM12 19V9M9 3l3 2l3-2\",\"fill\":\"none\",\"stroke\":\"#000000\",\"strokeWidth\":2}]",
+        "fillOverride": "",
+        "strokeOverride": "#f1c40f",
+        "preserveAspect": true
+      }
+    },
+    {
+      "id": "title-23",
+      "type": "typography:text",
+      "name": "Title: Purple Fill",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 736,
+        "width": 228,
+        "height": 16,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "Purple Fill",
+        "fontFamily": "Inter",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "fontStyle": "normal",
+        "color": "#aaaaaa",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "sub-23",
+      "type": "typography:text",
+      "name": "Subtitle: fillOverride: #9b59b6",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1254,
+        "y": 750,
+        "width": 228,
+        "height": 14,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "text": "fillOverride: #9b59b6",
+        "fontFamily": "Inter",
+        "fontSize": 10,
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "color": "#666666",
+        "align": "left",
+        "baseline": "top",
+        "lineHeight": 1.2
+      }
+    },
+    {
+      "id": "feat-5",
+      "type": "symbols:symbol",
+      "name": "sun",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "blendMode": "normal",
+      "transform": {
+        "x": 1264,
+        "y": 784,
+        "width": 208,
+        "height": 168,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0
+      },
+      "properties": {
+        "symbolId": "ph-sun",
+        "iconifyId": "ph:sun",
+        "viewBox": "0 0 256 256",
+        "paths": "[{\"d\":\"M120 40V16a8 8 0 0 1 16 0v24a8 8 0 0 1-16 0m72 88a64 64 0 1 1-64-64a64.07 64.07 0 0 1 64 64m-16 0a48 48 0 1 0-48 48a48.05 48.05 0 0 0 48-48M58.34 69.66a8 8 0 0 0 11.32-11.32l-16-16a8 8 0 0 0-11.32 11.32Zm0 116.68l-16 16a8 8 0 0 0 11.32 11.32l16-16a8 8 0 0 0-11.32-11.32M192 72a8 8 0 0 0 5.66-2.34l16-16a8 8 0 0 0-11.32-11.32l-16 16A8 8 0 0 0 192 72m5.66 114.34a8 8 0 0 0-11.32 11.32l16 16a8 8 0 0 0 11.32-11.32ZM48 128a8 8 0 0 0-8-8H16a8 8 0 0 0 0 16h24a8 8 0 0 0 8-8m80 80a8 8 0 0 0-8 8v24a8 8 0 0 0 16 0v-24a8 8 0 0 0-8-8m112-88h-24a8 8 0 0 0 0 16h24a8 8 0 0 0 0-16\",\"fill\":\"#000000\"}]",
+        "fillOverride": "#9b59b6",
+        "strokeOverride": "",
+        "preserveAspect": true
+      }
+    }
+  ]
+}

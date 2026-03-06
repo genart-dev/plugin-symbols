@@ -52,7 +52,7 @@ Renders SVG path data as a canvas layer. Paths are stored as JSON and drawn via 
 - **Row 3**: Tabler icons (stroke style) — butterfly, planet, campfire, sailboat, kayak, wave-square
 - **Row 4**: Layer features — fill override (red), stroke override (green), no-aspect-preserve, fill override (blue), stroke override (gold), fill override (purple)
 
-Regenerate with `node render-test-symbols.cjs` (requires `canvas` dev dependency and network access).
+Source: [`test-renders/symbol-layer.genart`](test-renders/symbol-layer.genart) (icon SVG data pre-fetched from Iconify). Regenerate with `bash test-renders/render.sh`.
 
 ## MCP Tools (7)
 
