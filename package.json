@@ -1,0 +1,66 @@
+{
+  "name": "@genart-dev/plugin-symbols",
+  "version": "0.1.0",
+  "description": "Vector symbol library plugin for genart.dev — design layer rendering, Iconify integration, and symbol management tools",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "genart.dev",
+    "email": "support@genart.dev",
+    "url": "https://genart.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/genart-dev/plugin-symbols.git"
+  },
+  "homepage": "https://genart.dev",
+  "keywords": [
+    "genart",
+    "generative-art",
+    "design-plugin",
+    "symbols",
+    "icons",
+    "iconify",
+    "svg",
+    "vector"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@genart-dev/core": "^0.3.0",
+    "@genart-dev/symbols": "^0.1.0"
+  },
+  "devDependencies": {
+    "canvas": "^3.2.1",
+    "path2d": "^0.3.1",
+    "tsup": "^8.3.6",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
