@@ -5,7 +5,7 @@ import { symbolMcpTools } from "./symbol-tools.js";
 const symbolsPlugin: DesignPlugin = {
   id: "symbols",
   name: "Symbols & Icons",
-  version: "0.1.0",
+  version: "0.2.0",
   tier: "free",
   description:
     "Vector symbol library with Iconify integration. Search, fetch, and place symbols on the design canvas or embed in algorithms.",
@@ -21,3 +21,10 @@ export default symbolsPlugin;
 export { symbolsPlugin };
 export { symbolLayerType };
 export { symbolMcpTools };
+export {
+  generateBatchPlacements,
+  type PlacementBounds,
+  type Placement,
+  type PlacementStrategy,
+  type BatchPlacementOptions,
+} from "./batch-placement.js";
