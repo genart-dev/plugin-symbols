@@ -167,9 +167,10 @@ function generateAlongPath(
 ): Placement[] {
   if (points.length === 0) return [];
   if (points.length === 1) {
+    const p = points[0]!;
     return Array.from({ length: count }, () => ({
-      x: points[0].x,
-      y: points[0].y,
+      x: p.x,
+      y: p.y,
       rotation: rotation(),
       scale: scale(),
     }));
@@ -179,17 +180,18 @@ function generateAlongPath(
   const segLengths: number[] = [];
   let totalLength = 0;
   for (let i = 1; i < points.length; i++) {
-    const dx = points[i].x - points[i - 1].x;
-    const dy = points[i].y - points[i - 1].y;
+    const dx = points[i]!.x - points[i - 1]!.x;
+    const dy = points[i]!.y - points[i - 1]!.y;
     const len = Math.sqrt(dx * dx + dy * dy);
     segLengths.push(len);
     totalLength += len;
   }
 
   if (totalLength === 0) {
+    const p = points[0]!;
     return Array.from({ length: count }, () => ({
-      x: points[0].x,
-      y: points[0].y,
+      x: p.x,
+      y: p.y,
       rotation: rotation(),
       scale: scale(),
     }));
@@ -204,14 +206,14 @@ function generateAlongPath(
     let accumulated = 0;
     let segIdx = 0;
     for (segIdx = 0; segIdx < segLengths.length; segIdx++) {
-      if (accumulated + segLengths[segIdx] >= targetDist) break;
-      accumulated += segLengths[segIdx];
+      if (accumulated + segLengths[segIdx]! >= targetDist) break;
+      accumulated += segLengths[segIdx]!;
     }
     segIdx = Math.min(segIdx, segLengths.length - 1);
 
-    const segStart = points[segIdx];
-    const segEnd = points[segIdx + 1];
-    const segLen = segLengths[segIdx];
+    const segStart = points[segIdx]!;
+    const segEnd = points[segIdx + 1] ?? segStart;
+    const segLen = segLengths[segIdx] ?? 0;
     const localT = segLen > 0 ? (targetDist - accumulated) / segLen : 0;
 
     placements.push({

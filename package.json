@@ -53,7 +53,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@genart-dev/core": "^0.3.0",
+    "@genart-dev/core": "^0.11.0",
     "@genart-dev/symbols": "^0.1.0"
   },
   "devDependencies": {
